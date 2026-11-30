@@ -4,9 +4,9 @@
 
 I work on both sides of security: **attacking** systems in labs (penetration testing, vulnerability assessment, CTFs) and **defending** them with tools that detect threats and clearly explain what they found.
 
-🎯 **Open to:** SOC Analyst · Penetration Tester · Security Engineer (junior / graduate roles)
-📍 Kuala Lumpur, Malaysia · open to remote and relocation
-📫 [LinkedIn](https://linkedin.com/in/abdellah-mohamed-42a297353) · [Email](mailto:abdallh.mo.2004@icloud.com)
+🎯 **Open to:** SOC Analyst · Penetration Tester · Security Engineer (junior / graduate roles)<br>
+📍 Kuala Lumpur, Malaysia · open to remote and relocation<br>
+📫 [LinkedIn](https://linkedin.com/in/abdellah-mohamed-42a297353) · [Email](mailto:abdallh.mo.2004@icloud.com)<br>
 🗣️ Arabic (native) · English (fluent)
 
 ---
@@ -38,10 +38,10 @@ Give it a suspicious `.eml` file and it answers **clean / suspicious / malicious
 
 ## 🛠️ Skills
 
-**Offensive:** network penetration testing · vulnerability assessment & exploitation · web app testing · CTFs
-**Defensive:** phishing analysis · threat detection · log analysis · digital forensics · MITRE ATT&CK · encryption & identity protection
-**Tools:** Kali Linux · Nmap · Wireshark · Metasploit · Burp Suite · OWASP ZAP · VirtualBox · Docker · Git · GitHub Actions
-**Languages:** Python · Bash · Java · C++ · JavaScript · HTML/CSS
+**Offensive:** network penetration testing · vulnerability assessment & exploitation · web app testing · CTFs<br>
+**Defensive:** phishing analysis · threat detection · log analysis · digital forensics · MITRE ATT&CK · encryption & identity protection<br>
+**Tools:** Kali Linux · Nmap · Wireshark · Metasploit · Burp Suite · OWASP ZAP · VirtualBox · Docker · Git · GitHub Actions<br>
+**Languages:** Python · Bash · Java · C++ · JavaScript · HTML/CSS<br>
 **Cloud & OS:** AWS · Ubuntu · Kali Linux · Windows
 
 ---
